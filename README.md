@@ -16,8 +16,8 @@ As capturas de tela que comprovam o bloqueio do formulário e a ausência do cam
 * `./evidencias/`
 
 ## Como Rodar o Projeto
-1. `git clone https://github.com/SEU_USUARIO/automacao-rubeus-cypress.git`
-2. `Etrar na pasta do projeto: cd automacao-rubeus-cypress`
+1. `git clone https://github.com/MariniTomazzoniCourtois/automacao-rubeus-cypress.git`
+2. `Entrar na pasta do projeto: cd automacao-rubeus-cypress`
 2. `Instalar as dependências: npm install`
 3. `Abrir o cypress: npx cypress open`
 4. `Rodar no terminal: npx cypress run`
