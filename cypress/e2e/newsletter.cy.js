@@ -19,8 +19,8 @@ Cypress.on('uncaught:exception', (err, runnable) => {
 
     // Valido que o campo 'base_legal' NÃO está visível ou não existe no DOM
     // Isso prova que o usuário não tem como preenchê-lo
-  //  cy.get('select[name="base_legal"]').should('not.exist');
-  //  cy.log('CONFIRMADO: O campo Base Legal não existe na página.');
+    cy.get('select[name="base_legal"]').should('not.exist');
+    cy.log('CONFIRMADO: O campo Base Legal não existe na página.');
 
      //E clico no botão "Concluir"
        cy.get('[name="rbBtnNext"]').click();
